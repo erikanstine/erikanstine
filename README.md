@@ -20,14 +20,8 @@
 
 ---
 
-## 📈 Stats & Activity
-![Erik's GitHub stats](https://github-readme-stats.vercel.app/api?username=erikanstine&show_icons=true&theme=default)
-
----
-
 ## 🌐 Connect
-- [LinkedIn](https://www.linkedin.com/in/erikanstine)  
-- [GitHub](https://github.com/erikanstine)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erikanstine)
 
 ---
 
